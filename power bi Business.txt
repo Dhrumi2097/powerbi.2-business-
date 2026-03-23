@@ -1,0 +1,21 @@
+Power BI Project Summary...
+(business Manager)
+
+
+In this project, I imported several Excel files into Power BI and cleaned the data using Power Query. I removed null values, remove duplicate's and set the correct data types. 
+
+Next, I created a data model using a Star Schema. The sales  table is the main table, connected to dimension tables such as Customer, Product, Region, and Date with ID columns. I also added a return table and linked it with sales table and date table through an inactive relationship.
+
+Following that, I built relationships between tables with appropriate one-to-many connections. I set the cross-filter direction to single to ensure accuracy. 
+
+I created hierarchies such as Date (Year, Quarter, Month, Date), Region (Country, State, City), and Product (Category, Subcategory, Product Name) to improve data analysis.
+
+Next, I applied formatting to the data. I set currency for revenue, whole numbers for quantity, and a date format for date columns. 
+
+Finally, I used a Matrix visual to analyze the data. It shows:
+
+- Sales by product category and region
+- Returns by fiscal year
+- Revenue by customer segment
+
+This project illustrates how to organize, model, and analyze data effectively in Power BI.
